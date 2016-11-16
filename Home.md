@@ -4,19 +4,19 @@
 
 `<script src="js/build/loader-full.js"></script>`
 
-## Showing the loader.
+## Showing the preloader.
 Show the loader is very easy , just need call the next function.
 
 `$.loaderFull();`
 
-## Hide the loader
+## Hide the preloader
 
 `$.loaderFull.remove();`
 
 ## Custom options.
 
 * backgroundLoader: Background color to show
-* textLoader : Text that appear while show the loader
+* textLoader : Text that appear while show the preloader
 * colorTextLoader : Color of the text
 * colorLoader : Color for animation spin
 * transparentLoader : Indicates if the background have a opacity
