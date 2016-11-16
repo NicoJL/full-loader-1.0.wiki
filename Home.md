@@ -2,6 +2,8 @@
 
 `<link rel="stylesheet" href="css/style.css">`
 
+`<script src="http://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.1.1.min.js"></script>`
+
 `<script src="js/build/loader-full.js"></script>`
 
 ## Showing the preloader.
