@@ -1,5 +1,7 @@
 # Setup instructions
 
+When you download the files you need , only load like this:
+
 `<link rel="stylesheet" href="css/style.css">`
 
 `<script src="http://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.1.1.min.js"></script>`
